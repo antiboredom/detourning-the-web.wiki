@@ -6,7 +6,7 @@ Please put links to your projects below:
 * [Name](http://mywebsite.com/)
 
 ## Project 1
-* [Name](http://mywebsite.com/)
+* Rebecca Ricks [Islamic Art Bot](http://rebecca-ricks.com/2017/02/02/islamic-art-bot/) & [Breitbart](http://rebecca-ricks.com/2017/01/31/detourning-breitbart-an-experiment-in-web-scraping/)
 
 
 
