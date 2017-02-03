@@ -3,9 +3,8 @@ Welcome to the Detourning The Web wiki!
 Please put links to your projects below:
 
 ## Assignment 1
-* [Name](http://mywebsite.com/)
+* Rebecca Ricks - [Islamic Art Bot](http://rebecca-ricks.com/2017/02/02/islamic-art-bot/) & [Detourning Breitbart](http://rebecca-ricks.com/2017/01/31/detourning-breitbart-an-experiment-in-web-scraping/)
 
 ## Project 1
-* Rebecca Ricks - [Islamic Art Bot](http://rebecca-ricks.com/2017/02/02/islamic-art-bot/) & [Detourning Breitbart](http://rebecca-ricks.com/2017/01/31/detourning-breitbart-an-experiment-in-web-scraping/)
 
 * Daniel Silber-Baker-[parade of marginalia](http://www.danielsilber-baker.com/detourning-the-web-week-1-marx-and-the-task-of-the-translator/) 
