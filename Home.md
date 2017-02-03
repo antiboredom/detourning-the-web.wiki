@@ -9,6 +9,6 @@ Please put links to your projects below:
 
 ## Project 1
 
-* Name(http://www.website.com/)
+* [Name](http://www.website.com/)
 
 
