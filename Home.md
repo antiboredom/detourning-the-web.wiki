@@ -7,6 +7,8 @@ Please put links to your projects below:
 
 * Daniel Silber-Baker-[parade of marginalia](http://www.danielsilber-baker.com/detourning-the-web-week-1-marx-and-the-task-of-the-translator/) 
 
+* Ruta - [Scraping Breitbart comments](http://www.itpruta.com/web-scraper-assignment/)
+
 ## Project 1
 
 * [Name](http://www.website.com/)
