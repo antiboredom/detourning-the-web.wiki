@@ -11,6 +11,8 @@ Please put links to your projects below:
 
 * EunJee - [Is it normal?](http://www.eunjee-kim.com/2017/01/31/detourning-the-web/)
 
+* Nicole - [Husband Opinions](http://nicole.pizza/itp/detourning-the-web/husband-opinions/)
+
 ## Project 1
 
 * [Name](http://www.website.com/)
