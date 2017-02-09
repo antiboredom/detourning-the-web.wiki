@@ -13,6 +13,6 @@ Please put links to your projects below:
 
 * [Name](http://www.website.com/)
 
-* Ruta - [Frankensteined](http://www.itpruta.com/do-america-wonderful-again/)
+* Ruta - [Frankensteined](http://www.itpruta.com/frankensteined/)
 
 
