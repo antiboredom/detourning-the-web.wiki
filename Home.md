@@ -9,9 +9,12 @@ Please put links to your projects below:
 
 * Ruta - [Scraping Breitbart comments](http://www.itpruta.com/web-scraper-assignment/)
 
+* EunJee - [Is it normal?](http://www.eunjee-kim.com/2017/01/31/detourning-the-web/)
+
 ## Project 1
 
 * [Name](http://www.website.com/)
 
 * Ruta - [Frankensteined](http://www.itpruta.com/frankensteined/)
 * Dhruv TURBO Mehrotra - [DJT Revision Wiki](https://twitter.com/DJTRevisionWiki)
+* EunJee - [Dear...](http://www.eunjee-kim.com/2017/02/09/dear/)
