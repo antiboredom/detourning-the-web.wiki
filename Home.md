@@ -3,7 +3,7 @@ Welcome to the Detourning The Web wiki!
 Please put links to your projects below:
 
 ## Assignment 1
-* Rebecca Ricks - [Islamic Art Bot](http://rebecca-ricks.com/2017/02/02/islamic-art-bot/) & [Detourning Breitbart](http://rebecca-ricks.com/2017/01/31/detourning-breitbart-an-experiment-in-web-scraping/)
+* Becca R - [Islamic Art Bot](http://rebecca-ricks.com/2017/02/02/islamic-art-bot/) & [Detourning Breitbart](http://rebecca-ricks.com/2017/01/31/detourning-breitbart-an-experiment-in-web-scraping/)
 
 * Daniel Silber-Baker-[parade of marginalia](http://www.danielsilber-baker.com/detourning-the-web-week-1-marx-and-the-task-of-the-translator/) 
 
@@ -19,5 +19,5 @@ Please put links to your projects below:
 
 * Ruta - [Frankensteined](http://www.itpruta.com/frankensteined/)
 * Dhruv TURBO Mehrotra - [DJT Revision Wiki](https://twitter.com/DJTRevisionWiki)
-
+* Becca R - [YouTube Tutorials](http://rebecca-ricks.com/tutorials/) + [blog post](http://rebecca-ricks.com/2017/02/05/youtube-tutorials/)
 * EunJee - [Dear...](http://www.eunjee-kim.com/2017/02/09/dear/)
