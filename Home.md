@@ -18,6 +18,9 @@ Please put links to your projects below:
 * Eve - [#DeleteFB](http://itpblog.evejweinberg.com/2017/02/09/week-2/)
 
 * Ruta - [Frankensteined](http://www.itpruta.com/frankensteined/)
+
 * Dhruv TURBO Mehrotra - [DJT Revision Wiki](https://twitter.com/DJTRevisionWiki)
+
 * Becca R - [YouTube Tutorials](http://rebecca-ricks.com/tutorials/) + [blog post](http://rebecca-ricks.com/2017/02/05/youtube-tutorials/)
+
 * EunJee - [Dear...](http://www.eunjee-kim.com/2017/02/09/dear/)
