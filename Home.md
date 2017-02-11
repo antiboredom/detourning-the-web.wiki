@@ -24,3 +24,5 @@ Please put links to your projects below:
 * Becca R - [YouTube Tutorials](http://rebecca-ricks.com/tutorials/) + [blog post](http://rebecca-ricks.com/2017/02/05/youtube-tutorials/)
 
 * EunJee - [Dear...](http://www.eunjee-kim.com/2017/02/09/dear/)
+
+* Perry - [News Filter](http://www.peiyu-luo.com/2017/02/10/find-vr-news-techcrunch/)
