@@ -13,6 +13,8 @@ Please put links to your projects below:
 
 * Nicole - [Husband Opinions](http://nicole.pizza/itp/detourning-the-web/husband-opinions/)
 
+* Francesca - [Breitbart headlines] (http://www.itp.franrodriguezsawaya.com/2017/02/12/first-scrape/)
+
 ## Project 1
 
 * Eve - [#DeleteFB](http://itpblog.evejweinberg.com/2017/02/09/week-2/)
@@ -26,3 +28,5 @@ Please put links to your projects below:
 * EunJee - [Dear...](http://www.eunjee-kim.com/2017/02/09/dear/)
 
 * Perry - [News Filter](http://www.peiyu-luo.com/2017/02/10/find-vr-news-techcrunch/)
+
+* Francesca - [Meet Teacher Betsy] (http://www.itp.franrodriguezsawaya.com/2017/02/12/meet-teacher-betsy/)
