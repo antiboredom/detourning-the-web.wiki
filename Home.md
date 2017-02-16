@@ -38,3 +38,5 @@ Please put links to your projects below:
 * Leon - [People Also Bought](http://leoneckert.com/2017/02/16/people-also-bought.html)
 
 * Chino - [What's your problem?](http://itp.chino.kim/symptomatic/)
+
+* Leslie - [Special Interests](http://www.leslieruckman.com/2017/02/16/special-interests/)
