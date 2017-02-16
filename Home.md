@@ -34,3 +34,5 @@ Please put links to your projects below:
 * Francesca - [Meet Teacher Betsy] (http://www.itp.franrodriguezsawaya.com/2017/02/12/meet-teacher-betsy/)
 
 * Wipawe - [r/showerThoughts for shower](http://www.neon-sense.com/2017/02/15/showerthoughts/)
+
+* Leon - [People Also Bought](https://github.com/leoneckert/people-also-bought)
