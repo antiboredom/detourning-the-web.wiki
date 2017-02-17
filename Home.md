@@ -15,7 +15,6 @@ Please put links to your projects below:
 
 * Francesca - [Breitbart headlines] (http://www.itp.franrodriguezsawaya.com/2017/02/12/first-scrape/)
 
-* rebecca - [emo skin tone haikus] (https://github.com/rebleo/dtrng/blob/master/hw1/emojiSkinToneHaiku.pdf)
 
 ## Project 1
 
@@ -40,3 +39,5 @@ Please put links to your projects below:
 * Chino - [What's your problem?](http://itp.chino.kim/symptomatic/)
 
 * Leslie - [Special Interests](http://www.leslieruckman.com/2017/02/16/special-interests/)
+
+* rebecca - [emo skin tone haikus] (https://github.com/rebleo/dtrng/blob/master/hw1/emojiSkinToneHaiku.pdf)
