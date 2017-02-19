@@ -17,6 +17,8 @@ Please put links to your projects below:
 
 * Leslie - [Billionaires] (http://www.leslieruckman.com/2017/02/02/billionaires/)
 
+* rebecca - [emoji have names too](https://github.com/rebleo/dtrng/blob/master/hw1/emojinames.txt)
+
 
 
 ## Project 1
