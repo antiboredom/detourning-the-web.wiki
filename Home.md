@@ -19,7 +19,7 @@ Please put links to your projects below:
 
 * rebecca - [emoji have names too](https://github.com/rebleo/dtrng/blob/master/hw1/emojinames.txt)
 
-
+* Zach - [5 star reviews for Black TopHeadWare 3 Hole Ski Mask](http://zachcoble.com/itp/detourning-week1/)
 
 ## Project 1
 
@@ -46,3 +46,5 @@ Please put links to your projects below:
 * Leslie - [Special Interests](http://www.leslieruckman.com/2017/02/16/special-interests/)
 
 * rebecca - [emo skin tone haikus] (https://github.com/rebleo/dtrng/blob/master/hw1/emojiSkinToneHaiku.pdf)
+
+* Zach - [Cabinet Ratings](http://zachcoble.com/itp/detourning-week3/)
