@@ -50,3 +50,7 @@ Please put links to your projects below:
 * Zach - [Cabinet Ratings](http://zachcoble.com/itp/detourning-week3/)
 
 * Aarón - [i scraped skylar jessen's instagram using selenium](https://github.com/montoyamoraga/project_instagram_scraper)
+
+## Assignment 2
+
+* Aarón - [i scraped skylar jessen's instagram using selenium and then put on top of it random shakespeare sonnets with comic sans](https://github.com/montoyamoraga/itp_detourning_the_web/tree/master/assignments/assignment_02)
