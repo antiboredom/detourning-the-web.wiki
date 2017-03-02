@@ -56,3 +56,5 @@ Please put links to your projects below:
 * Aarón - [i scraped skylar jessen's instagram using selenium and then put on top of it random shakespeare sonnets with comic sans](https://github.com/montoyamoraga/itp_detourning_the_web/tree/master/assignments/assignment_02)
 
 * Nicole - [Hungry FreshDirect](https://gist.github.com/nicolehe/c6b47d125a3a600f8198ae52c62cb856) this is not working btw :(
+
+* Ruta [alpaca moods](http://www.itpruta.com/detourning-the-web-experimenting-with-images-and-text/) -- I couldn't get Flickr and Google to work (maybe I had wrong selectors?), so am stuck with Shutterstock and watermarks
