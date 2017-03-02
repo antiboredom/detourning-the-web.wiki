@@ -59,3 +59,5 @@ Please put links to your projects below:
 
 * Ruta - [alpaca moods](http://www.itpruta.com/detourning-the-web-experimenting-with-images-and-text/) -- I couldn't get Flickr and Google to work (maybe I had wrong selectors?), so am stuck with Shutterstock and watermarks
 * Jade and Lucie - [How to be a buddhist (in the Internet era)] (https://hereisjade.github.io/Detourning-the-web-hw/im_a_buddhist_v1/)
+
+* Becca R - [Kurosawa's Ran](https://vimeo.com/206324898) + [blog post](http://rebecca-ricks.com/2017/03/02/film-trailers-as-told-through-visually-similar-images/) 
