@@ -58,3 +58,4 @@ Please put links to your projects below:
 * Nicole - [Hungry FreshDirect](https://gist.github.com/nicolehe/c6b47d125a3a600f8198ae52c62cb856) this is not working btw :(
 
 * Ruta - [alpaca moods](http://www.itpruta.com/detourning-the-web-experimenting-with-images-and-text/) -- I couldn't get Flickr and Google to work (maybe I had wrong selectors?), so am stuck with Shutterstock and watermarks
+* Jade and Lucie - [I am a buddhist] (https://hereisjade.github.io/Detourning-the-web-hw/im_a_buddhist_v1/)
