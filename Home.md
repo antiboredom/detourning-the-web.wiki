@@ -65,3 +65,5 @@ Please put links to your projects below:
 * Leslie - [Existential Pricing](http://www.leslieruckman.com/2017/03/02/existential-pricing/) 
 
 * daniel - [the thing](http://danielsilber-baker.com/detourningpresentation/) and [the documentation](http://www.danielsilber-baker.com/detourning-web-scraper-to-poetry-word-pool-activity/)
+
+* Wipawe - [mine](http://www.neon-sense.com/2017/03/02/my-artwork/)
