@@ -63,3 +63,5 @@ Please put links to your projects below:
 * Becca R - [Kurosawa's Ran](http://rebecca-ricks.com/2017/03/02/film-trailers-as-told-through-visually-similar-images/) 
 
 * Leslie - [Existential Pricing](http://www.leslieruckman.com/2017/03/02/existential-pricing/) 
+
+* daniel - [the thing](http://danielsilber-baker.com/detourningpresentation/) and [the documentation](http://www.danielsilber-baker.com/detourning-web-scraper-to-poetry-word-pool-activity/)
