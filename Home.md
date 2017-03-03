@@ -61,3 +61,5 @@ Please put links to your projects below:
 * Jade and Lucie - [How to be a buddhist (in the Internet era)] (https://hereisjade.github.io/Detourning-the-web-hw/im_a_buddhist_v1/)
 
 * Becca R - [Kurosawa's Ran](http://rebecca-ricks.com/2017/03/02/film-trailers-as-told-through-visually-similar-images/) 
+
+* Leslie - [Existential Pricing](http://www.leslieruckman.com/2017/03/02/existential-pricing/) 
