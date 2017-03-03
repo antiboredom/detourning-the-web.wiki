@@ -69,3 +69,5 @@ Please put links to your projects below:
 * Wipawe - [mine](http://www.neon-sense.com/2017/03/02/my-artwork/)
 
 * Zach - [collages](http://zachcoble.com/itp/detourning-week4/)
+
+* Joy - [Finding Waldo](http://www.eunjee-kim.com/2017/03/01/freakishly-hard-finding-waldo/)
