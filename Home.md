@@ -71,3 +71,5 @@ Please put links to your projects below:
 * Zach - [collages](http://zachcoble.com/itp/detourning-week4/)
 
 * Joy - [Finding Waldo](http://www.eunjee-kim.com/2017/03/01/freakishly-hard-finding-waldo/)
+
+* rebecca - [permute emoji](https://github.com/rebleo/dtrng/blob/master/hw2/hw2.pdf)
