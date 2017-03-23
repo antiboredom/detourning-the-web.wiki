@@ -73,3 +73,5 @@ Please put links to your projects below:
 * Joy - [Finding Waldo](http://www.eunjee-kim.com/2017/03/01/freakishly-hard-finding-waldo/)
 
 * rebecca - [permute emoji](https://github.com/rebleo/dtrng/blob/master/hw2/hw2.pdf)
+
+* Eve - [surf the web with me] (http://itpblog.evejweinberg.com/2017/03/23/detourn-midterm/)
