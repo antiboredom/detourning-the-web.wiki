@@ -79,3 +79,5 @@ Please put links to your projects below:
 ## Final Projects
 
 * Your name [project name](http://projectlink)
+
+* Becca R - [imagined geographies](http://rebecca-ricks.com/2017/03/25/locating-facebook-metadata-in-physical-landscapes/)
