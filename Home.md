@@ -83,3 +83,5 @@ Please put links to your projects below:
 * Becca R - [imagined geographies](http://rebecca-ricks.com/2017/03/25/locating-facebook-metadata-in-physical-landscapes/)
 
 * EunJee Kim [Deep zzz](https://docs.google.com/a/nyu.edu/presentation/d/1rFxhYktBLOyh7cgSLXebbkJQD-g1B2B8MRPnYRlbqPU/edit?usp=sharing)
+
+* Nicole He [The Best Art](http://the-best-art.computer)
