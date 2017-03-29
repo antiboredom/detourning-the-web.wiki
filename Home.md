@@ -87,3 +87,5 @@ Please put links to your projects below:
 * Nicole He [The Best Art](http://the-best-art.computer)
 
 * Ruta [Frankensteined](https://github.com/rutaitp/frankensteinexyz)
+
+* Wipawe [r/showerThoughts](http://www.neon-sense.com/2017/03/23/showerthoughts-automated/)
