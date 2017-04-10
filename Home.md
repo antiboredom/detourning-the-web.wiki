@@ -94,3 +94,5 @@ Please put links to your projects below:
 
 * Aarón Montoya-Moraga [instagram scraper](https://github.com/montoyamoraga/nyu_itp/tree/master/detourning_the_web/assignments/assignment_03)
 * rebecca (marks) leopold [Sappho: Broad City](http://www.oldobjectsnewideas.com/sapphoBroadCity/)
+
+* Leslie Ruckman [Existential Pricing] (https://leslieruckman.github.io/existential-pricing-website/)
